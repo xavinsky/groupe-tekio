@@ -1,0 +1,7 @@
+# Ce que partagent les sites du groupe.
+nom: tekio.org
+url: https://tekio.org/
+image: tux.png                    # en tête de chaque page, lien vers l'accueil du groupe
+favicon: /favicon.png
+langue: fr
+locale: fr_FR
