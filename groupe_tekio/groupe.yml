@@ -25,6 +25,10 @@ projets:
   - nom: MemorIA GCP
     url: https://tekio.org/memoria-gcp/
     desc: Aide-mémoire data, IA et DevOps sur Google Cloud.
+  - nom: MemorIA Scaleway
+    url: https://tekio.org/memoria-scaleway/
+    desc: Aide-mémoire data, IA et DevOps sur Scaleway.
+    en_ligne: false               # cité seulement par les constructions locales
   - nom: ExemplIA
     url: https://tekio.org/exemplia/
     desc: Usage des LLM en entreprise, sur modèles locaux, avec garde, évaluation et observabilité.
