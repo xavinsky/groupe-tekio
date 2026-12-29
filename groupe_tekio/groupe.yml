@@ -7,6 +7,14 @@ langue: fr
 locale: fr_FR
 indexer_lexique: false            # les pages lexique sont en noindex et hors sitemap
 
+# Page du lexique de tous les sites, construite par `python -m moteur_publication.lexiquia`.
+lexique_commun:
+  nom: LexiquIA
+  url: https://tekio.org/lexiquia/
+  marque: '<div class="marque"><a href="./">Lexiqu<sup>IA</sup></a></div>'
+  titre: LexiquIA, le lexique de l'IA
+  description: Lexique des termes et sigles de l'IA, de la data et du cloud, réunis depuis les sites de tekio.org.
+
 # Listés dans le menu latéral de l'accueil de chaque site (qui ne se cite pas lui-même).
 projets:
   - nom: MemorIA
@@ -24,3 +32,4 @@ projets:
   - nom: Codia
     url: https://tekio.org/codia/
     desc: Générateur de squelettes Python pour un projet de Machine Learning ou de Deep Learning.
+    index: false                  # application : ni recherche ni lexique
