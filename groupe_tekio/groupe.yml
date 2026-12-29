@@ -22,6 +22,12 @@ projets:
   - nom: MemorIA
     url: https://tekio.org/memoria/
     desc: Aide-mémoire data science et IA — ML, deep learning, RL, maths, LLM et MLOps, syntaxes, lexique et références.
+  - nom: ExemplIA
+    url: https://tekio.org/exemplia/
+    desc: Usage des LLM en entreprise, sur modèles locaux, avec garde, évaluation et observabilité.
+  - nom: AmeliorIA
+    url: https://tekio.org/amelioria/
+    desc: Améliorer un modèle existant sans réentraîner de zéro — 20 méthodes, exemples mesurés.
   - nom: MemorIA GCP
     url: https://tekio.org/memoria-gcp/
     desc: Aide-mémoire data, IA et DevOps sur Google Cloud.
@@ -29,12 +35,6 @@ projets:
     url: https://tekio.org/memoria-scaleway/
     desc: Aide-mémoire data, IA et DevOps sur Scaleway.
     en_ligne: false               # cité seulement par les constructions locales
-  - nom: ExemplIA
-    url: https://tekio.org/exemplia/
-    desc: Usage des LLM en entreprise, sur modèles locaux, avec garde, évaluation et observabilité.
-  - nom: AmeliorIA
-    url: https://tekio.org/amelioria/
-    desc: Améliorer un modèle existant sans réentraîner de zéro — 20 méthodes, exemples mesurés.
   - nom: Codia
     url: https://tekio.org/codia/
     desc: Générateur de squelettes Python pour un projet de Machine Learning ou de Deep Learning.
