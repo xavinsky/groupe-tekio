@@ -14,6 +14,8 @@ lexique_commun:
   marque: '<div class="marque"><a href="./">Lexiqu<sup>IA</sup></a></div>'
   titre: LexiquIA, le lexique de l'IA
   description: Lexique des termes et sigles de l'IA, de la data et du cloud, réunis depuis les sites de tekio.org.
+  reunir:                         # noms d'un même terme, en plus de ceux que la page réunit seule
+    - [Agent, Agent (LLM)]
 
 # Listés dans le menu latéral de l'accueil de chaque site (qui ne se cite pas lui-même).
 projets:
