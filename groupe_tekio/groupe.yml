@@ -34,7 +34,6 @@ projets:
   - nom: MemorIA Scaleway
     url: https://tekio.org/memoria-scaleway/
     desc: Aide-mémoire data, IA et DevOps sur Scaleway.
-    en_ligne: false               # cité seulement par les constructions locales
   - nom: Codia
     url: https://tekio.org/codia/
     desc: Générateur de squelettes Python pour un projet de Machine Learning ou de Deep Learning.
