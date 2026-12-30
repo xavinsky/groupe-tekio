@@ -21,7 +21,7 @@ lexique_commun:
 projets:
   - nom: MemorIA
     url: https://tekio.org/memoria/
-    desc: Aide-mémoire data science et IA — ML, deep learning, RL, maths, LLM et MLOps, syntaxes, lexique et références.
+    desc: L'IA et la data science expliquées. ML, deep learning, RL, maths, LLM et MLOps, syntaxes, lexique et références.
   - nom: ExemplIA
     url: https://tekio.org/exemplia/
     desc: Usage des LLM en entreprise, sur modèles locaux, avec garde, évaluation et observabilité.
